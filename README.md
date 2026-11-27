@@ -58,7 +58,8 @@ To design and simulate a CMOS inverter circuit using Synopsys EDA tools, analyze
 ## Output
 #### 1.Transient Analysis  Output
 
-<img width="1600" height="900" alt="WhatsApp Image 2026-11-27 at 12 44 47 PM" src="https://github.com/user-attachments/assets/e822da99-daad-4e95-bf42-7746929a16b7" />
+<img width="1600" height="714" alt="image" src="https://github.com/user-attachments/assets/e5fda4e8-3a01-4404-80ca-58027642ef14" />
+
 
 ## Results:
 
